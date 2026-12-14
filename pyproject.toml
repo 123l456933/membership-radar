@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "membership-radar"
+version = "0.1.0"
+description = "低价会员价格监控框架：只报有货最低价，售罄沉底，未核实单独标注 / Honest low-price membership monitoring"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+membership-radar = "membership_radar.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["membership_radar*"]

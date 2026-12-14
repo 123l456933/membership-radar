@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Test / coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Generated reports
+report.md
+report.json
+*.local.json
+
+# Secrets / local config — never commit real accounts or cookies
+.env
+*.env
+cookies*.json
+secrets/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store

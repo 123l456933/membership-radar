@@ -1,0 +1,100 @@
+{
+  "offers": [
+    {
+      "checked_at": "2026-12-14T09:30:00+08:00",
+      "merchant": "云朵小铺（虚构）",
+      "price": 18.9,
+      "product": "NovaAI Plus 会员（1个月）",
+      "stock": "in_stock",
+      "url": "https://example.com/shops/cloudlet/novaai-plus"
+    },
+    {
+      "checked_at": "2026-12-14T09:32:00+08:00",
+      "merchant": "星尘数码（虚构）",
+      "price": 16.5,
+      "product": "NovaAI Plus 会员（1个月）",
+      "stock": "in_stock",
+      "url": "https://example.com/shops/stardust/novaai-plus"
+    },
+    {
+      "checked_at": "2026-12-14T09:35:00+08:00",
+      "merchant": "极光集市（虚构）",
+      "price": 21.0,
+      "product": "NovaAI Plus 会员（1个月）",
+      "stock": "in_stock",
+      "url": "https://example.com/shops/aurora/novaai-plus"
+    },
+    {
+      "checked_at": "2026-12-14T09:36:00+08:00",
+      "merchant": "白鲸优选（虚构）",
+      "price": 9.9,
+      "product": "NovaAI Plus 会员（1个月）",
+      "stock": "sold_out",
+      "url": "https://example.com/shops/beluga/novaai-plus"
+    },
+    {
+      "checked_at": "2026-12-14T09:37:00+08:00",
+      "merchant": "青禾小店（虚构）",
+      "price": 12.0,
+      "product": "NovaAI Plus 会员（1个月）",
+      "stock": "unknown",
+      "url": "https://example.com/shops/greenfield/novaai-plus"
+    },
+    {
+      "checked_at": "2026-12-14T09:40:00+08:00",
+      "merchant": "云朵小铺（虚构）",
+      "price": 45.0,
+      "product": "PixelMind Pro 会员（3个月）",
+      "stock": "in_stock",
+      "url": "https://example.com/shops/cloudlet/pixelmind-pro"
+    },
+    {
+      "checked_at": "2026-12-14T09:41:00+08:00",
+      "merchant": "极光集市（虚构）",
+      "price": 39.9,
+      "product": "PixelMind Pro 会员（3个月）",
+      "stock": "in_stock",
+      "url": "https://example.com/shops/aurora/pixelmind-pro"
+    },
+    {
+      "checked_at": "2026-12-14T09:42:00+08:00",
+      "merchant": "星尘数码（虚构）",
+      "price": 52.0,
+      "product": "PixelMind Pro 会员（3个月）",
+      "stock": "in_stock",
+      "url": "https://example.com/shops/stardust/pixelmind-pro"
+    },
+    {
+      "checked_at": "2026-12-14T09:43:00+08:00",
+      "merchant": "青禾小店（虚构）",
+      "price": 48.0,
+      "product": "PixelMind Pro 会员（3个月）",
+      "stock": "in_stock",
+      "url": "https://example.com/shops/greenfield/pixelmind-pro"
+    },
+    {
+      "checked_at": "2026-12-14T09:44:00+08:00",
+      "merchant": "白鲸优选（虚构）",
+      "price": 29.9,
+      "product": "PixelMind Pro 会员（3个月）",
+      "stock": "sold_out",
+      "url": "https://example.com/shops/beluga/pixelmind-pro"
+    },
+    {
+      "checked_at": "2026-12-14T09:45:00+08:00",
+      "merchant": "星尘数码（虚构）",
+      "price": 8.8,
+      "product": "EchoChat Premium 会员（1个月）",
+      "stock": "unknown",
+      "url": "https://example.com/shops/stardust/echochat-premium"
+    },
+    {
+      "checked_at": "2026-12-14T09:46:00+08:00",
+      "merchant": "白鲸优选（虚构）",
+      "price": 6.6,
+      "product": "EchoChat Premium 会员（1个月）",
+      "stock": "sold_out",
+      "url": "https://example.com/shops/beluga/echochat-premium"
+    }
+  ]
+}
